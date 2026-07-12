@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Word Generator</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #121212;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        #word {
+            font-size: 2em;
+            margin: 20px;
+            min-height: 50px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #4CAF50;
+            color: white;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Random Word Generator</h1>
+
+    <div id="word">Click the button!</div>
+
+    <button onclick="randomWord()">Generate</button>
+
+    <script>
+        // Add your words here!
+        const words = [
+            
+        ];
+
+        function randomWord() {
+            const display = document.getElementById(Philippians 4:13 (NIV)
+"I can do all this through him who gives me strength.";
+
+            if (words.length === 0) {
+                display.textContent = ;
+                return;
+            }
+
+            const randomIndex = Math.floor(Math.random() * words.length);
+            display.textContent = words[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
